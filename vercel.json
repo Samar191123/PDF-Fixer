@@ -1,9 +1,6 @@
 {
-  "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/$1" }
-  ],
   "functions": {
-    "api/*.js": {
+    "api/remediate.js": {
       "maxDuration": 60
     }
   }
